@@ -3,22 +3,26 @@
     <g transform="translate(350, 100)">
     
         <text  text-anchor="middle"
-                style="font-family: Impact; font-size: 99px; fill: #e76f31" 
-                transform="translate(-189,1)rotate(0)">model</text>
+                style="font-family: Impact; font-size: 99px; fill: #e98135" 
+                transform="translate(166,-21)rotate(0)">model</text>
         
         <text  text-anchor="middle"
-                style="font-family: Impact; font-size: 79px; fill: #9d536c" 
-                transform="translate(115,-25)rotate(0)">product</text>
+                style="font-family: Impact; font-size: 79px; fill: #eaa23b" 
+                transform="translate(-151,7)rotate(0)">product</text>
         
         <text  text-anchor="middle"
-                style="font-family: Impact; font-size: 62px; fill: #b63138" 
-                transform="translate(118,34)rotate(0)">modeling</text>
+                style="font-family: Impact; font-size: 62px; fill: #6ea874" 
+                transform="translate(167,37)rotate(0)">modeling</text>
         
         <text  text-anchor="middle"
-                style="font-family: Impact; font-size: 52px; fill: #da7931" 
-                transform="translate(-185,46)rotate(0)">computing</text>
+                style="font-family: Impact; font-size: 49px; fill: #81c130" 
+                transform="translate(-49,-56)rotate(0)">lines</text>
         
         <text  text-anchor="middle"
-                style="font-family: Impact; font-size: 40px; fill: #c42020" 
-                transform="translate(-199,-63)rotate(0)">code</text>
+                style="font-family: Impact; font-size: 48px; fill: #ec9637" 
+                transform="translate(-235,-58)rotate(0)">security</text>
+        
+        <text  text-anchor="middle"
+                style="font-family: Impact; font-size: 43px; fill: #81c130" 
+                transform="translate(-148,44)rotate(0)">languages</text>
         </g></svg>
