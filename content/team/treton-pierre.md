@@ -1,9 +1,10 @@
 ---
 name: Pierre Treton
 organization: Université de Rennes
-position: Research Engineer
-category: engineer # Possible values are: [member, alumni, former] default: member
+position: Ph.D. Student
+category: phd
 social:
+    home: https://pierretre.github.io/
     linkedin: pierre-treton-806875195
     github: pierretre
 dateOfStay: 
