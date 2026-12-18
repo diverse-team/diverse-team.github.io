@@ -1,8 +1,8 @@
 ---
 name: Pierre CHEVET
-organization: INRIA
-position: Research Engineer
-category: engineer
+organization: INSA
+position: Ph.D. Student
+category: phd
 social:
     home: https://pierre-chevet.fr
     linkedin: pierre-chevet
